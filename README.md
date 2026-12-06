@@ -95,7 +95,7 @@ Bu oturumdaki gerçek kullanıcı isteminden iki kısa alıntı:
 - Mobil: 390 × 844 görünüm ayarı; ölçülen içerik ve kullanılabilir genişlik 375 px, yatay taşma yok.
 - Gerçek tarayıcıya depolama hatası enjekte edilmedi; bu yollar otomatik testlerde kontrol edildi. Fiziksel telefonda test yapılmadı.
 
-PDF yönergesindeki teknoloji seçimi React + Vite; asistan kullanımı ChatGPT ve Codex; ortam VS Code proje klasörü ve sade CSS; planlama ekranlar/veri modeli; geliştirme kaynak kod ve testler; dokümantasyon README ve ekran görüntüleri ile karşılanır. Public depo ve canlı yayın son teslim notuyla doğrulanır. PDF'deki örnekler ilham kaynağı olarak ele alındı. VS Code yapay zekâ eklentisinin etkinliği bu oturumda ayrıca doğrulanmadı.
+PDF yönergesindeki teknoloji seçimi React + Vite; asistan kullanımı ChatGPT ve Codex; ortam VS Code proje klasörü ve sade CSS; planlama ekranlar/veri modeli; geliştirme kaynak kod ve testler; dokümantasyon README ve ekran görüntüleri ile karşılanır. Public depo ve canlı yayın son teslim notuyla doğrulanır. PDF'deki örnekler ilham kaynağı olarak ele alındı. `code --list-extensions` çıktısında VS Code için `anthropic.claude-code` ve `saoudrizwan.claude-dev` (Cline) yapay zekâ eklentileri kurulu görüldü; bu projede bu eklentilerden işlem yürütülmedi.
 
 ## Teslim formuna yapıştırılacak açıklama
 
