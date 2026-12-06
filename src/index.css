@@ -1,7 +1,51 @@
 :root {
+  --bg-page: #f5f7ff;
+  --bg-header: rgba(255, 255, 255, 0.94);
+  --bg-surface: #ffffff;
+  --bg-surface-soft: #f8faff;
+  --bg-input: #f8faff;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --text-placeholder: #64748b;
+  --border-subtle: #e2e8f6;
+  --border-strong: #c7d2fe;
+
+  --brand-primary: #4f46e5;
+  --brand-primary-hover: #4338ca;
+  --brand-primary-active: #3730a3;
+  --brand-gradient: linear-gradient(135deg, #4f46e5 0%, #6366f1 55%, #3b82f6 100%);
+  --brand-gradient-hover: linear-gradient(135deg, #4338ca 0%, #4f46e5 55%, #2563eb 100%);
+  --brand-gradient-active: linear-gradient(135deg, #3730a3 0%, #4338ca 100%);
+  --brand-soft: #eef2ff;
+  --brand-soft-hover: #e0e7ff;
+  --brand-soft-text: #3730a3;
+
+  --coral: #ff5a36;
+  --coral-soft: #ffedd5;
+  --coral-border: #fdba74;
+  --coral-text: #c2410c;
+
+  --emerald: #059669;
+  --emerald-soft: #d1fae5;
+  --emerald-border: #a7f3d0;
+  --emerald-text: #047857;
+
+  --danger: #dc2626;
+  --danger-gradient: linear-gradient(135deg, #dc2626 0%, #e11d48 100%);
+  --danger-gradient-hover: linear-gradient(135deg, #b91c1c 0%, #be123c 100%);
+  --danger-gradient-active: linear-gradient(135deg, #991b1b 0%, #9f1239 100%);
+  --danger-soft: #fff1f2;
+  --danger-text: #be123c;
+
+  --shadow-card: 0 8px 24px rgba(79, 70, 229, 0.06);
+  --shadow-card-hover: 0 12px 28px rgba(79, 70, 229, 0.12);
+  --shadow-primary: 0 6px 16px rgba(79, 70, 229, 0.28);
+  --shadow-primary-hover: 0 8px 22px rgba(79, 70, 229, 0.38);
+
   font-family: "Segoe UI", sans-serif;
-  color: #263e3c;
-  background: #f8f9f5;
+  color: var(--text-primary);
+  background: var(--bg-page);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -12,6 +56,10 @@
 body {
   margin: 0;
   min-width: 0;
+  background:
+    radial-gradient(circle at 8% 0%, rgba(99, 102, 241, 0.08), transparent 36%),
+    radial-gradient(circle at 92% 10%, rgba(255, 90, 54, 0.08), transparent 32%),
+    var(--bg-page);
 }
 button,
 input,
@@ -24,13 +72,15 @@ button {
 }
 button:focus-visible,
 a:focus-visible {
-  outline: 3px solid #b7612d;
+  outline: 3px solid var(--coral);
   outline-offset: 4px;
 }
 input:focus,
 textarea:focus {
-  outline: 2px solid #41756c;
+  outline: 2px solid var(--brand-primary);
   outline-offset: 2px;
+  border-color: var(--brand-primary);
+  background: var(--bg-surface);
 }
 a {
   color: inherit;
