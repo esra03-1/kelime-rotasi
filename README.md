@@ -92,7 +92,7 @@ Bu oturumdaki gerçek kullanıcı isteminden iki kısa alıntı:
 - Beş depolama testi geçti: boş başlangıç, kelime/durum yazıp okuma, bozuk JSON/şema, okuma engeli, yazma kotası.
 - Tarayıcı: boş defter ve test, yalnızca boşluk girişi, kırpma, harf duyarsız tekrar engeli, düzenleme, silmeyi iptal/onaylama, yenilemede kayıt ve durumların korunması.
 - Mini test: önce gizli anlam, anlam ve örneği açma, iki cevap türü, sıradaki kart, 3 kelimede 2 Bildim / 1 Tekrar et özeti, yeniden başlatma.
-- Mobil: 390 × 844 görünüm ayarı; ölçülen içerik ve kullanılabilir genişlik 375 px, yatay taşma yok.
+- Mobil: 320 × 740 ve 390 × 844 görünüm ayarları; dikey kaydırma çubuğu sonrası kullanılabilir/içerik genişlikleri sırasıyla 305/305 ve 375/375 px, yatay taşma yok. Son denetimde 320 px görünümde saptanan sabit gövde minimum genişliği kaldırıldı.
 - Gerçek tarayıcıya depolama hatası enjekte edilmedi; bu yollar otomatik testlerde kontrol edildi. Fiziksel telefonda test yapılmadı.
 
 PDF yönergesindeki teknoloji seçimi React + Vite; asistan kullanımı ChatGPT ve Codex; ortam VS Code proje klasörü ve sade CSS; planlama ekranlar/veri modeli; geliştirme kaynak kod ve testler; dokümantasyon README ve ekran görüntüleri ile karşılanır. Public depo ve canlı yayın son teslim notuyla doğrulanır. PDF'deki örnekler ilham kaynağı olarak ele alındı. `code --list-extensions` çıktısında VS Code için `anthropic.claude-code` ve `saoudrizwan.claude-dev` (Cline) yapay zekâ eklentileri kurulu görüldü; bu projede bu eklentilerden işlem yürütülmedi.
@@ -106,3 +106,11 @@ Kelime Rotası, İngilizce öğrenmeye yeni başlayanların kendi kelime defteri
 Public depo ve README oturum açılmamış tarayıcıda açılarak doğrulandı. GitHub Actions temiz kurulum, lint, beş test, üretim derlemesi ve Pages yayınını başarıyla tamamladı. Canlı sitede kelime ekleme, yenilemede kalıcılık, anlam ve örnek cümleyi açma, “Bildim” ve tur özeti doğrulandı; tarayıcı konsolunda hata görülmedi. Sonraki `main` commit'leri aynı kontrol ve yayın akışını otomatik çalıştırır.
 
 Vercel oturumu geçersiz olduğundan eşdeğer statik yayın hizmeti GitHub Pages kullanıldı. Teslim formu bağlantısı paylaşılmadığı için form doldurulmadı ve gönderilmedi; yukarıdaki iki bağlantı ve proje açıklaması teslim için hazırdır.
+
+## Son teslim denetimi — 6 Aralık 2026
+
+Önceki tamamlanma raporu kanıt olarak alınmadan, PDF yönergesinin üç sayfası yeniden incelendi. Public GitHub deposu ayrı `tmp/teslim-denetimi` klasörüne temiz klonlandı. Windows, Node.js 24.12.0 ve npm 11.6.2 ortamında README'deki `npm install` uygulandı; kurulum başarılı, güvenlik açığı sayısı 0 ve kilit dosyası değişmeden kaldı. `npm run lint`, `npm test` (5/5) ve `npm run build` başarılı oldu. `npm run dev` ayrı portta açılarak GitHub Pages üretim sürümünden bağımsız sınandı.
+
+Chromium tabanlı uygulama içi tarayıcıda her iki ortamda boş/tekrarlı giriş, kırpma, ekleme, düzenleme, silmeden vazgeçme ve onaylama, yenilemede kelime/durum kalıcılığı, önce gizli anlam, örnek cümle, Bildim/Tekrar et, tur özeti ve yeniden başlatma yeniden doğrulandı. Normal kullanımdaki konsol hata listeleri boştu. Geçici denetim kayıtları üretim adresinin bu tarayıcıdaki defterinden kaldırıldı; önceki kayıt korundu. Ekran görüntüleri düzeltilmiş uygulamadan, örnekler gerçek formdan girilerek yenilendi.
+
+GitHub oturumu kapalı tarayıcıda depo `Public` olarak görüntülendi; README görseli gerçek piksel boyutlarıyla yüklendi. Üretim JavaScript, CSS ve simge adresleri HTTP 200 döndü. Teslim commit'i ile `github-pages` deployment SHA'sı son yayın sonrasında karşılaştırılır; güncel yayın kaydı [Actions](https://github.com/esra03-1/kelime-rotasi/actions) sayfasındadır.
