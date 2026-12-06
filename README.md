@@ -5,7 +5,7 @@
 ## Bağlantılar ve teslim
 
 - GitHub: https://github.com/esra03-1/kelime-rotasi
-- Yayın hedefi: https://esra03-1.github.io/kelime-rotasi/ (yayın doğrulaması son teslim notunda güncellenir).
+- Canlı uygulama: https://esra03-1.github.io/kelime-rotasi/ (tarayıcıda doğrulandı).
 - Teslim formu bağlantısı paylaşılmadığından form gönderilmemiştir.
 
 ## Amaç, ekranlar ve tasarım kararları
@@ -103,4 +103,6 @@ Kelime Rotası, İngilizce öğrenmeye yeni başlayanların kendi kelime defteri
 
 ## Son teslim notu
 
-GitHub deposu oluşturuldu; yükleme ve canlı yayın doğrulaması sürüyor. Vercel oturumu geçersiz olduğundan eşdeğer statik yayın hizmeti GitHub Pages kullanılıyor. Teslim formu gönderilmedi.
+Public depo ve README oturum açılmamış tarayıcıda açılarak doğrulandı. GitHub Actions temiz kurulum, lint, beş test, üretim derlemesi ve Pages yayınını başarıyla tamamladı. Canlı sitede kelime ekleme, yenilemede kalıcılık, anlam ve örnek cümleyi açma, “Bildim” ve tur özeti doğrulandı; tarayıcı konsolunda hata görülmedi. Sonraki `main` commit'leri aynı kontrol ve yayın akışını otomatik çalıştırır.
+
+Vercel oturumu geçersiz olduğundan eşdeğer statik yayın hizmeti GitHub Pages kullanıldı. Teslim formu bağlantısı paylaşılmadığı için form doldurulmadı ve gönderilmedi; yukarıdaki iki bağlantı ve proje açıklaması teslim için hazırdır.
