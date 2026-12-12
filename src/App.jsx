@@ -25,10 +25,16 @@ export default function App() {
     uyariAyarla(hata);
     mesajAyarla(hata ? "" : "Değişiklikler bu tarayıcıya kaydedildi.");
   }
-  const gorunen = kelimeler.filter((k) =>
-    `${k.ingilizce} ${k.turkce}`
-      .toLocaleLowerCase("tr")
-      .includes(arama.toLocaleLowerCase("tr")),
+  const sorgu = arama.trim().normalize("NFC");
+  const ingilizceSorgu = sorgu.toLowerCase();
+  const turkceSorgu = sorgu.toLocaleLowerCase("tr");
+  const gorunen = kelimeler.filter(
+    (k) =>
+      k.ingilizce.normalize("NFC").toLowerCase().includes(ingilizceSorgu) ||
+      `${k.ingilizce} ${k.turkce}`
+        .normalize("NFC")
+        .toLocaleLowerCase("tr")
+        .includes(turkceSorgu),
   );
   return (
     <>
